@@ -17,13 +17,20 @@ With `lazy.nvim`:
 
 ```lua
 {
-  dir = '/home/jim/Code/blink_preview.nvim',
+  'nobleach/blink_preview.nvim',
   cmd = 'BlinkPreview',
   keys = {
     { '<leader>bp', '<cmd>BlinkPreview<cr>', desc = 'Preview blink.cmp popups' },
   },
   opts = {},
 }
+```
+
+For a manual install, clone the repository into a directory on your `runtimepath`:
+
+```sh
+git clone https://github.com/nobleach/blink_preview.nvim.git \
+  ~/.local/share/nvim/site/pack/plugins/start/blink_preview.nvim
 ```
 
 No dependency on `blink.cmp` is required in the spec: if blink.cmp is lazy-loaded and not loaded yet, the plugin asks lazy.nvim to load it (so your blink.cmp `opts` are applied) before opening the preview. With other plugin managers, make sure blink.cmp is set up before opening the preview.
